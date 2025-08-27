@@ -1,0 +1,254 @@
+<html>
+ <head>
+  <title>
+   Student-Recruiter Communication Platform
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-50 min-h-screen flex flex-col">
+  <header class="bg-white shadow-md">
+   <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-semibold text-indigo-600">
+     ConnectHub
+    </h1>
+    <nav class="space-x-6 hidden md:flex">
+     <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#dashboard">
+      Dashboard
+     </a>
+     <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#messages">
+      Messages
+     </a>
+     <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#profile">
+      Profile
+     </a>
+     <a class="text-gray-700 hover:text-indigo-600 font-medium" href="#logout">
+      Logout
+     </a>
+    </nav>
+    <button class="md:hidden text-gray-700 focus:outline-none" id="mobile-menu-button">
+     <i class="fas fa-bars fa-lg">
+     </i>
+    </button>
+   </div>
+   <nav class="hidden md:hidden bg-white border-t border-gray-200" id="mobile-menu">
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#dashboard">
+     Dashboard
+    </a>
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#messages">
+     Messages
+    </a>
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#profile">
+     Profile
+    </a>
+    <a class="block px-4 py-3 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 font-medium" href="#logout">
+     Logout
+    </a>
+   </nav>
+  </header>
+  <main class="flex-grow container mx-auto px-4 py-6">
+   <section class="mb-10" id="dashboard">
+    <h2 class="text-3xl font-semibold text-gray-800 mb-6">
+     Dashboard
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+     <div class="bg-white rounded-lg shadow p-6 flex flex-col justify-between">
+      <div>
+       <h3 class="text-xl font-semibold text-indigo-600 mb-2">
+        Total Students
+       </h3>
+       <p class="text-4xl font-bold text-gray-900">
+        1,245
+       </p>
+      </div>
+      <img alt="Icon representing a group of diverse students" class="mt-4 w-20 h-20 object-contain self-end" height="100" src="https://storage.googleapis.com/a1aa/image/bcfaa651-ea10-4ba3-c5a8-39c4b80448c6.jpg" width="100"/>
+     </div>
+     <div class="bg-white rounded-lg shadow p-6 flex flex-col justify-between">
+      <div>
+       <h3 class="text-xl font-semibold text-indigo-600 mb-2">
+        Total Recruiters
+       </h3>
+       <p class="text-4xl font-bold text-gray-900">
+        320
+       </p>
+      </div>
+      <img alt="Icon representing professional recruiters in business attire" class="mt-4 w-20 h-20 object-contain self-end" height="100" src="https://storage.googleapis.com/a1aa/image/3cf3f41c-2fc2-4f5e-4211-8b5c3cf925a6.jpg" width="100"/>
+     </div>
+     <div class="bg-white rounded-lg shadow p-6 flex flex-col justify-between">
+      <div>
+       <h3 class="text-xl font-semibold text-indigo-600 mb-2">
+        Messages Exchanged
+       </h3>
+       <p class="text-4xl font-bold text-gray-900">
+        8,430
+       </p>
+      </div>
+      <img alt="Icon representing chat bubbles symbolizing communication" class="mt-4 w-20 h-20 object-contain self-end" height="100" src="https://storage.googleapis.com/a1aa/image/48b1dec0-f29c-41e4-91e6-26d229e53eda.jpg" width="100"/>
+     </div>
+    </div>
+   </section>
+   <section class="mb-10" id="messages">
+    <h2 class="text-3xl font-semibold text-gray-800 mb-6">
+     Messages
+    </h2>
+    <div class="bg-white rounded-lg shadow p-6 max-w-4xl mx-auto">
+     <div class="flex flex-col space-y-4 max-h-[400px] overflow-y-auto mb-4">
+      <div class="flex items-start space-x-4">
+       <img alt="Profile picture of student named Sarah Thompson, young woman with short curly hair and glasses" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/86baeefa-3825-4537-0e2a-6050ab5ebe9e.jpg" width="48"/>
+       <div>
+        <p class="text-sm font-semibold text-indigo-600">
+         Sarah Thompson
+         <span class="text-gray-500 text-xs ml-2">
+          10:15 AM
+         </span>
+        </p>
+        <p class="text-gray-700">
+         Hello, I am interested in the software developer internship. Could you please share more details?
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4 self-end flex-row-reverse">
+       <img alt="Profile picture of recruiter named John Roberts, middle-aged man with short hair and a suit" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/49f37ecc-bdfb-4444-b2d4-42e4a6e9b46f.jpg" width="48"/>
+       <div class="bg-indigo-100 rounded-lg p-3 max-w-xs">
+        <p class="text-gray-800">
+         Hi Sarah, thanks for reaching out! The internship is a 3-month program focusing on full-stack development. Would you like to schedule an interview?
+        </p>
+        <p class="text-gray-500 text-xs mt-1">
+         10:17 AM
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4">
+       <img alt="Profile picture of student named Sarah Thompson, young woman with short curly hair and glasses" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/86baeefa-3825-4537-0e2a-6050ab5ebe9e.jpg" width="48"/>
+       <div>
+        <p class="text-gray-700">
+         Yes, that sounds great! I am available next week.
+        </p>
+        <p class="text-gray-500 text-xs mt-1">
+         10:18 AM
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4 self-end flex-row-reverse">
+       <img alt="Profile picture of recruiter named John Roberts, middle-aged man with short hair and a suit" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/49f37ecc-bdfb-4444-b2d4-42e4a6e9b46f.jpg" width="48"/>
+       <div class="bg-indigo-100 rounded-lg p-3 max-w-xs">
+        <p class="text-gray-800">
+         Perfect! I will send you the interview schedule shortly.
+        </p>
+        <p class="text-gray-500 text-xs mt-1">
+         10:19 AM
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4">
+       <img alt="Profile picture of student named Sarah Thompson, young woman with short curly hair and glasses" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/86baeefa-3825-4537-0e2a-6050ab5ebe9e.jpg" width="48"/>
+       <div>
+        <p class="text-gray-700">
+         Thank you so much!
+        </p>
+        <p class="text-gray-500 text-xs mt-1">
+         10:20 AM
+        </p>
+       </div>
+      </div>
+      <div class="flex items-start space-x-4 self-end flex-row-reverse">
+       <img alt="Profile picture of recruiter named John Roberts, middle-aged man with short hair and a suit" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/49f37ecc-bdfb-4444-b2d4-42e4a6e9b46f.jpg" width="48"/>
+       <div class="bg-indigo-100 rounded-lg p-3 max-w-xs">
+        <p class="text-gray-800">
+         You're welcome! Looking forward to speaking with you.
+        </p>
+        <p class="text-gray-500 text-xs mt-1">
+         10:21 AM
+        </p>
+       </div>
+      </div>
+     </div>
+     <form class="flex space-x-3" id="message-form">
+      <input class="flex-grow border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Type your message..." required="" type="text"/>
+      <button class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700 transition" type="submit">
+       Send
+      </button>
+     </form>
+    </div>
+   </section>
+   <section class="mb-10 max-w-3xl mx-auto" id="profile">
+    <h2 class="text-3xl font-semibold text-gray-800 mb-6">
+     Profile
+    </h2>
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
+     <img alt="Profile picture of a user, smiling young adult with casual attire" class="rounded-full w-36 h-36 object-cover" height="150" src="https://storage.googleapis.com/a1aa/image/a586d1f6-53b7-42f6-c468-a84d367d3d61.jpg" width="150"/>
+     <div class="flex-grow">
+      <h3 class="text-2xl font-semibold text-indigo-600 mb-2">
+       Sarah Thompson
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Computer Science Student at XYZ University
+      </p>
+      <div class="space-y-3">
+       <div>
+        <h4 class="font-semibold text-gray-800">
+         Email
+        </h4>
+        <p class="text-gray-600">
+         sarah.thompson@example.com
+        </p>
+       </div>
+       <div>
+        <h4 class="font-semibold text-gray-800">
+         Phone
+        </h4>
+        <p class="text-gray-600">
+         +1 (555) 123-4567
+        </p>
+       </div>
+       <div>
+        <h4 class="font-semibold text-gray-800">
+         Skills
+        </h4>
+        <p class="text-gray-600">
+         JavaScript, React, Node.js, Python
+        </p>
+       </div>
+       <div>
+        <h4 class="font-semibold text-gray-800">
+         Bio
+        </h4>
+        <p class="text-gray-600">
+         Passionate about software development and eager to connect with recruiters for internship opportunities.
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-white border-t border-gray-200 py-6 mt-auto">
+   <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+    © 2024 ConnectHub. All rights reserved.
+   </div>
+  </footer>
+  <script>
+   const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Simple message form submission simulation
+    const messageForm = document.getElementById('message-form');
+    messageForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Message sent! (This is a demo, no backend connected)');
+      messageForm.reset();
+    });
+  </script>
+ </body>
+</html>
